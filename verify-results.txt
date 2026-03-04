@@ -1,0 +1,353 @@
+﻿
+[1m[35mΓòöΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòù[0m
+[1m[35mΓòæ  BugHunter Pro v4.0 ΓÇö FULL VERIFICATION ENGINE                Γòæ[0m
+[1m[35mΓòæ  Target: https://www.myntra.com/                             Γòæ[0m
+[1m[35mΓòæ  Date: 2026-03-04T18:52:07.210Z                              Γòæ[0m
+[1m[35mΓòÜΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓò¥[0m
+
+[2mRunning 14 verification modules against all critical/high findings...[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  1. SSTI ΓÇö Server-Side Template Injection[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Testing storeContext and p params for template execution...
+  [2m[CANARY][0m storeContext="sstican4mx03h" ΓåÆ NOT reflected (468867 bytes)
+  [31m[CRITICAL][0m Jinja2/Twig: "49" found but param NOT reflected ΓÇö REAL SSTI?!
+  [32m[CLEAN][0m storeContext + Jinja2 string mul: "7777777" not in response
+  [31m[CRITICAL][0m Freemarker/Mako: "49" found but param NOT reflected ΓÇö REAL SSTI?!
+  [31m[CRITICAL][0m ERB: "49" found but param NOT reflected ΓÇö REAL SSTI?!
+  [32m[CLEAN][0m No template engine errors triggered on storeContext
+  [2m[CANARY][0m p="sstican4mx03h" ΓåÆ REFLECTED (468884 bytes)
+  [32m[CLEAN][0m p + Jinja2/Twig: "49" not in response
+  [32m[CLEAN][0m p + Jinja2 string mul: "7777777" not in response
+  [32m[CLEAN][0m p + Freemarker/Mako: "49" not in response
+  [32m[CLEAN][0m p + ERB: "49" not in response
+  [32m[CLEAN][0m No template engine errors triggered on p
+
+  [33mΓÜá∩╕Å  INCONCLUSIVE[0m ΓÇö [1mSSTI on storeContext[0m
+  [2mCould not confirm reflection pattern. Manual testing recommended.[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  2. XSS ΓÇö Cross-Site Scripting[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Testing if reflected values are HTML-escaped or raw...
+  [2m[RAW][0m Unencoded reflection: false
+  [2m[ENCODED][0m HTML-encoded reflection: true
+  [2m[URLENC][0m URL-encoded reflection: true
+  [32m[SAFE][0m Script tag: payload filtered or encoded
+  [32m[SAFE][0m IMG onerror: payload filtered or encoded
+  [32m[SAFE][0m SVG break: payload filtered or encoded
+  [32m[SAFE][0m Attr break: payload filtered or encoded
+  [32m[SAFE][0m JS protocol: payload filtered or encoded
+
+  [32mΓ£à FALSE POSITIVE[0m ΓÇö [1mReflected XSS on p parameter[0m
+  [2mAll dangerous payloads are HTML-encoded or URL-encoded in the response. The reflection is safe.[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  3. SQL Injection[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Testing for SQL errors and boolean/time-based blind SQLi...
+  [32m[CLEAN][0m "'" ΓåÆ no SQL errors (status 200)
+  [32m[CLEAN][0m "''" ΓåÆ no SQL errors (status 200)
+  [32m[CLEAN][0m """ ΓåÆ no SQL errors (status 200)
+  [32m[CLEAN][0m "' OR '1'='1" ΓåÆ no SQL errors (status 403)
+  [32m[CLEAN][0m "1' AND 1=CONVERT(int,@@version)--" ΓåÆ no SQL errors (status 403)
+  [2m[BOOLEAN][0m AND-true: 373 bytes | AND-false: 373 bytes | diff: 0
+  [32m[CLEAN][0m No significant boolean-based difference
+  [2m[INFO][0m Baseline response time: 1081ms
+  [32m[NORMAL][0m MySQL SLEEP: 41ms (+-1040ms)
+  [32m[NORMAL][0m MSSQL WAITFOR: 41ms (+-1040ms)
+  [32m[NORMAL][0m PostgreSQL pg_sleep: 44ms (+-1037ms)
+
+  [32mΓ£à FALSE POSITIVE[0m ΓÇö [1mSQL Injection[0m
+  [2mNo SQL errors, no boolean differences, no timing anomalies. Likely reflection-based FP.[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  4. HTTP Request Smuggling[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Testing CL.TE, TE.CL, and TE.TE confusion...
+  [2m[BASELINE][0m POST baseline: 580ms, status 404
+  [32m[NORMAL][0m CL.TE Basic: 188ms, status 404
+  [32m[NORMAL][0m TE.CL Basic: 625ms, status 404
+  [33m[STATUS][0m TE.TE Double Value: status 501 ΓÇö server may process CL/TE differently
+  [32m[NORMAL][0m TE.TE Tab Obfuscation: 366ms, status 404
+
+  [32mΓ£à FALSE POSITIVE[0m ΓÇö [1mHTTP Request Smuggling[0m
+  [2mNo timing delays, no connection resets, no status anomalies. CDN/WAF normalizes conflicting headers.[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  5. Path Traversal / Local File Inclusion[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Testing p parameter for file read capabilities...
+  [32m[CLEAN][0m /etc/passwd: no file content detected
+  [32m[CLEAN][0m win hosts: no file content detected
+  [32m[CLEAN][0m double-dot bypass: no file content detected
+  [32m[CLEAN][0m /proc/self/environ: no file content detected
+  [32m[CLEAN][0m file:// protocol: no file content detected
+  [32m[CLEAN][0m PHP filter: no file content detected
+
+  [32mΓ£à FALSE POSITIVE[0m ΓÇö [1mPath Traversal / LFI[0m
+  [2mNo file content signatures found. Payloads are reflected but not executed.[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  6. SSRF ΓÇö Server-Side Request Forgery[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Testing p parameter for internal resource access...
+  [33m[SIZEDIFF][0m Localhost: response size differs by 468493 bytes
+  [33m[SIZEDIFF][0m AWS IMDS: response size differs by 468493 bytes
+  [33m[SIZEDIFF][0m GCP Metadata: response size differs by 468493 bytes
+  [33m[SIZEDIFF][0m File protocol: response size differs by 468493 bytes
+
+  [32mΓ£à FALSE POSITIVE[0m ΓÇö [1mSSRF[0m
+  [2mNo internal resource access detected. URL values reflected but not fetched server-side.[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  7. NoSQL Injection[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Testing MongoDB operator injection on parameters...
+  [32m[CLEAN][0m $ne operator: no errors, normal response
+  [32m[CLEAN][0m $gt operator: no errors, normal response
+  [32m[CLEAN][0m $regex operator: no errors, normal response
+  [32m[CLEAN][0m $exists operator: no errors, normal response
+
+  [32mΓ£à FALSE POSITIVE[0m ΓÇö [1mNoSQL Injection[0m
+  [2mNo NoSQL errors or response anomalies. Operators treated as regular strings.[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  8. XXE ΓÇö XML External Entity Injection[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Sending XML payloads with DTD entity declarations...
+  [32m[CLEAN][0m Basic XXE /etc/passwd: status 403, no file content or errors
+  [32m[CLEAN][0m XXE /etc/hostname: status 403, no file content or errors
+  [32m[CLEAN][0m SVG XXE: status 403, no file content or errors
+  [32m[CLEAN][0m SOAP XXE: status 403, no file content or errors
+
+  [32mΓ£à FALSE POSITIVE[0m ΓÇö [1mXXE Injection[0m
+  [2mServer does not process XML bodies. Returns standard HTML regardless.[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  9. Open Redirect[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Testing common redirect parameter names...
+  [32m[CLEAN][0m ?redirect= ΓåÆ status 200, no redirect
+  [32m[CLEAN][0m ?redirect_uri= ΓåÆ status 200, no redirect
+  [32m[CLEAN][0m ?next= ΓåÆ status 200, no redirect
+  [32m[CLEAN][0m ?returnTo= ΓåÆ status 200, no redirect
+  [32m[CLEAN][0m ?goto= ΓåÆ status 200, no redirect
+  [32m[CLEAN][0m ?url= ΓåÆ status 200, no redirect
+  [32m[CLEAN][0m ?continue= ΓåÆ status 200, no redirect
+  [32m[CLEAN][0m ?return= ΓåÆ status 200, no redirect
+  [32m[CLEAN][0m ?target= ΓåÆ status 200, no redirect
+
+  [32mΓ£à FALSE POSITIVE[0m ΓÇö [1mOpen Redirect[0m
+  [2mNo open redirect. Server returns 200 for all tested params.[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  10. Cookie Security Analysis[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Analyzing Set-Cookie headers...
+  [2m[INFO][0m Found 12 cookie(s)
+
+  [1mCookie: _mxab_[0m
+  [2mValue length: 0 chars[0m
+  [2mFull: _mxab_=; Domain=.myntra.com; Path=/; Expires=Wed, 04 Mar 2026 19:22:43 GMT...[0m
+  [33m[MISSING][0m HttpOnly: false
+  [33m[MISSING][0m Secure: false
+  [33m[MISSING][0m SameSite: MISSING
+
+  [1mCookie: _pv[0m
+  [2mValue length: 7 chars[0m
+  [2mFull: _pv=default; Domain=.myntra.com; Path=/; Expires=Wed, 04 Mar 2026 18:57:43 GMT; HttpOnly...[0m
+  [32m[OK][0m HttpOnly: true
+  [33m[MISSING][0m Secure: false
+  [33m[MISSING][0m SameSite: MISSING
+
+  [1mCookie: dp[0m
+  [2mValue length: 1 chars[0m
+  [2mFull: dp=d; Domain=.myntra.com; Path=/; Expires=Wed, 04 Mar 2026 18:58:43 GMT; HttpOnly...[0m
+  [32m[OK][0m HttpOnly: true
+  [33m[MISSING][0m Secure: false
+  [33m[MISSING][0m SameSite: MISSING
+
+  [1mCookie: at[0m
+  [2mValue length: 423 chars[0m
+  [2mFull: at=ZXlKaGJHY2lPaUpJVXpJMU5pSXNJbXRwWkNJNklqRWlMQ0owZVhBaU9pSktWMVFpZlEuZXlKdWFXUjRJam9pTlRNNVpHRTVORGd0TVRkbVlpMHhNV1l4TFRsbE1qWXRPV1V6WXpjNU5qQmpaVEV...[0m
+  [32m[OK][0m HttpOnly: true
+  [33m[MISSING][0m Secure: false
+  [33m[MISSING][0m SameSite: MISSING
+
+  [1mCookie: bc[0m
+  [2mValue length: 4 chars[0m
+  [2mFull: bc=true; Domain=.myntra.com; Path=/...[0m
+  [33m[MISSING][0m HttpOnly: false
+  [33m[MISSING][0m Secure: false
+  [33m[MISSING][0m SameSite: MISSING
+
+  [1mCookie: utm_track_v1[0m
+  [2mValue length: 133 chars[0m
+  [2mFull: utm_track_v1=%7B%22utm_source%22%3A%22direct%22%2C%22utm_medium%22%3A%22direct%22%2C%22trackstart%22%3A1772650363%2C%22trackend%22%3A1772650423%7D; Do...[0m
+  [32m[OK][0m HttpOnly: true
+  [33m[MISSING][0m Secure: false
+  [33m[MISSING][0m SameSite: MISSING
+
+  [1mCookie: lt_timeout[0m
+  [2mValue length: 1 chars[0m
+  [2mFull: lt_timeout=1; Domain=.myntra.com; Path=/; Expires=Wed, 04 Mar 2026 19:22:43 GMT; HttpOnly...[0m
+  [32m[OK][0m HttpOnly: true
+  [33m[MISSING][0m Secure: false
+  [33m[MISSING][0m SameSite: MISSING
+
+  [1mCookie: lt_session[0m
+  [2mValue length: 1 chars[0m
+  [2mFull: lt_session=1; Domain=.myntra.com; Path=/; Expires=Wed, 04 Mar 2026 19:22:43 GMT; HttpOnly...[0m
+  [32m[OK][0m HttpOnly: true
+  [33m[MISSING][0m Secure: false
+  [33m[MISSING][0m SameSite: MISSING
+  [31m[ENTROPY][0m Session cookie "lt_session" has only 1 char(s) ΓÇö GUESSABLE!
+
+  [1mCookie: utrid[0m
+  [2mValue length: 75 chars[0m
+  [2mFull: utrid=cV4eSwd9dQ53ZWwNSwFAMCMyMzgyOTE3NzczJDI%3D.54e092ec27dd7a337b0c60969b5f2b52; Domain=.myntra.com; Path=/; Expires=Mon, 31 Aug 2026 18:52:43 GMT; ...[0m
+  [32m[OK][0m HttpOnly: true
+  [33m[MISSING][0m Secure: false
+  [33m[MISSING][0m SameSite: MISSING
+
+  [1mCookie: _d_id[0m
+  [2mValue length: 36 chars[0m
+  [2mFull: _d_id=23e956b9-6edc-4fa6-be40-7fd1975fbd92; Domain=.myntra.com; Path=/; Expires=Tue, 28 Nov 2028 18:52:43 GMT...[0m
+  [33m[MISSING][0m HttpOnly: false
+  [33m[MISSING][0m Secure: false
+  [33m[MISSING][0m SameSite: MISSING
+
+  [1mCookie: _abck[0m
+  [2mValue length: 495 chars[0m
+  [2mFull: _abck=8E1A29564463ACE7F52C0C11CC1E77D7~-1~YAAQ3PUwF58ah7acAQAAvPkxug/IO1gHpQKi2ax8qQVLMekvyYDEfM279bvRdJlMFJJiHbfLrNzC3fkuBnNUquyiNWLO1ycMxgVzoKCwX1TQ...[0m
+  [33m[MISSING][0m HttpOnly: false
+  [32m[OK][0m Secure: true
+  [33m[MISSING][0m SameSite: MISSING
+
+  [1mCookie: bm_sz[0m
+  [2mValue length: 441 chars[0m
+  [2mFull: bm_sz=5CE6B00A1427F22FF1F775D8475123BA~YAAQ3PUwF6Aah7acAQAAvPkxuh+cKrdgI9RooPD9Fr7vwpGuGcimIzcL1a8lbHWFIasezo15KzwX0QbvNHlbVhNvrrnWkiq3JgxJAegnEBNMopj...[0m
+  [33m[MISSING][0m HttpOnly: false
+  [33m[MISSING][0m Secure: false
+  [33m[MISSING][0m SameSite: MISSING
+  [2m[INFO][0m Checking session fixation...
+  [32m[OK][0m "_mxab_" changes between requests ΓÇö good
+  [33m[FIXATION][0m "_pv" same value across requests ΓÇö potential session fixation
+  [33m[FIXATION][0m "dp" same value across requests ΓÇö potential session fixation
+  [32m[OK][0m "at" changes between requests ΓÇö good
+  [33m[FIXATION][0m "bc" same value across requests ΓÇö potential session fixation
+  [33m[FIXATION][0m "utm_track_v1" same value across requests ΓÇö potential session fixation
+  [33m[FIXATION][0m "lt_timeout" same value across requests ΓÇö potential session fixation
+  [33m[FIXATION][0m "lt_session" same value across requests ΓÇö potential session fixation
+  [32m[OK][0m "utrid" changes between requests ΓÇö good
+  [32m[OK][0m "_d_id" changes between requests ΓÇö good
+  [32m[OK][0m "_abck" changes between requests ΓÇö good
+  [32m[OK][0m "bm_sz" changes between requests ΓÇö good
+
+  [33m≡ƒƒí LIKELY REAL[0m ΓÇö [1mCookie Security Issues[0m
+  [2mFound 35 issue(s): _mxab_: missing HttpOnly; _mxab_: missing Secure; _mxab_: SameSite=MISSING; _pv: missing Secure; _pv: SameSite=MISSING; dp: missing Secure; dp: SameSite=MISSING; at: missing Secure; at: SameSite=MISSING; bc: missing HttpOnly; bc: missing Secure; bc: SameSite=MISSING; utm_track_v1: missing Secure; utm_track_v1: SameSite=MISSING; lt_timeout: missing Secure; lt_timeout: SameSite=MISSING; lt_session: missing Secure; lt_session: SameSite=MISSING; lt_session: low entropy (1 chars); utrid: missing Secure; utrid: SameSite=MISSING; _d_id: missing HttpOnly; _d_id: missing Secure; _d_id: SameSite=MISSING; _abck: missing HttpOnly; _abck: SameSite=MISSING; bm_sz: missing HttpOnly; bm_sz: missing Secure; bm_sz: SameSite=MISSING; _pv: possible session fixation; dp: possible session fixation; bc: possible session fixation; utm_track_v1: possible session fixation; lt_timeout: possible session fixation; lt_session: possible session fixation[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  11. Security Headers[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Checking security header presence and configuration...
+  [31m[MISSING][0m CSP header not present
+  [33m[WEAK][0m HSTS max-age=15768000 (should be ΓëÑ31536000)
+  [32m[PRESENT][0m X-Frame-Options: SAMEORIGIN
+  [32m[PRESENT][0m X-Content-Type-Options: nosniff
+  [33m[MISSING][0m Referrer-Policy header not present
+  [33m[MISSING][0m Permissions-Policy header not present
+  [33m[MISSING][0m COOP header not present
+  [33m[LEAKED][0m x-powered-by: Express
+
+  [33m≡ƒƒí LIKELY REAL[0m ΓÇö [1mSecurity Headers[0m
+  [2m6 issue(s): Missing CSP; Weak HSTS max-age (15768000); Missing Referrer-Policy; Missing Permissions-Policy; Missing COOP; Info leak: x-powered-by=Express[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  12. CORS Misconfiguration[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Testing with various malicious Origin headers...
+  [32m[OK][0m Origin: https://evil.com ΓåÆ no ACAO header (good)
+  [32m[OK][0m Origin: null ΓåÆ no ACAO header (good)
+  [32m[OK][0m Origin: https://sub.www.myntra.com ΓåÆ no ACAO header (good)
+  [32m[OK][0m Origin: https://www.myntra.com.evil.com ΓåÆ no ACAO header (good)
+
+  [32mΓ£à FALSE POSITIVE[0m ΓÇö [1mCORS Misconfiguration[0m
+  [2mCORS properly restricts cross-origin access.[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  13. Prototype Pollution[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Testing __proto__ and constructor injection...
+  [32m[CLEAN][0m __proto__[polluted]=true ΓåÆ no effect
+  [32m[CLEAN][0m constructor[prototype][polluted]=true ΓåÆ no effect
+  [32m[CLEAN][0m __proto__.polluted=true ΓåÆ no effect
+
+  [32mΓ£à FALSE POSITIVE[0m ΓÇö [1mPrototype Pollution[0m
+  [2mNo prototype pollution. __proto__ params reflected in URL but not processed.[0m
+
+
+[1m[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+[1m[36m  14. IDOR / Broken Access Control[0m
+[36mΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöüΓöü[0m
+  [36m[INFO][0m Testing sequential ID access and auth bypass...
+  [32m[OK][0m /api/user/1 ΓåÆ 404 (403822 bytes)
+  [32m[OK][0m /api/users/1 ΓåÆ 404 (403822 bytes)
+  [32m[OK][0m /api/profile/1 ΓåÆ 404 (403822 bytes)
+  [32m[OK][0m /api/order/1 ΓåÆ 404 (403822 bytes)
+  [32m[OK][0m /api/v1/user/1 ΓåÆ 404 (403822 bytes)
+  [32m[OK][0m /api/v1/users/1 ΓåÆ 404 (403822 bytes)
+  [32m[OK][0m /api/account/1 ΓåÆ 404 (403822 bytes)
+  [32m[OK][0m /user/1 ΓåÆ 404 (403822 bytes)
+  [32m[OK][0m /profile/1 ΓåÆ 404 (403822 bytes)
+  [31m[IDOR][0m /admin ΓåÆ 200 with data: email, phone, address, password, ssn, credit
+  [32m[OK][0m /api/admin ΓåÆ 404 (403822 bytes)
+
+  [33m≡ƒƒí LIKELY REAL[0m ΓÇö [1mIDOR / Broken Access[0m
+  [2mSensitive data accessible via sequential IDs without auth![0m
+
+
+
+[1mΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ[0m
+[1m  COMPLETE VERIFICATION SUMMARY[0m
+[1mΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉΓòÉ[0m
+
+[33m[1m
+  ≡ƒƒí LIKELY REAL ΓÇö NEEDS MANUAL VERIFICATION (3):[0m
+     ΓÇó Cookie Security Issues: Found 35 issue(s): _mxab_: missing HttpOnly; _mxab_: missing Secure; _mxab_: SameSite=MISSING; _pv: missing Secure; _pv: SameSite=MISSING; dp: missing Secure; dp: SameSite=MISSING; at: missing Secure; at: SameSite=MISSING; bc: missing HttpOnly; bc: missing Secure; bc: SameSite=MISSING; utm_track_v1: missing Secure; utm_track_v1: SameSite=MISSING; lt_timeout: missing Secure; lt_timeout: SameSite=MISSING; lt_session: missing Secure; lt_session: SameSite=MISSING; lt_session: low entropy (1 chars); utrid: missing Secure; utrid: SameSite=MISSING; _d_id: missing HttpOnly; _d_id: missing Secure; _d_id: SameSite=MISSING; _abck: missing HttpOnly; _abck: SameSite=MISSING; bm_sz: missing HttpOnly; bm_sz: missing Secure; bm_sz: SameSite=MISSING; _pv: possible session fixation; dp: possible session fixation; bc: possible session fixation; utm_track_v1: possible session fixation; lt_timeout: possible session fixation; lt_session: possible session fixation
+     ΓÇó Security Headers: 6 issue(s): Missing CSP; Weak HSTS max-age (15768000); Missing Referrer-Policy; Missing Permissions-Policy; Missing COOP; Info leak: x-powered-by=Express
+     ΓÇó IDOR / Broken Access: Sensitive data accessible via sequential IDs without auth!
+[33m
+  ΓÜá∩╕Å  INCONCLUSIVE (1):[0m
+     ΓÇó SSTI on storeContext: Could not confirm reflection pattern. Manual testing recommended.
+[32m
+  Γ£à CONFIRMED FALSE POSITIVES (10):[0m
+     ΓÇó Reflected XSS on p parameter
+     ΓÇó SQL Injection
+     ΓÇó HTTP Request Smuggling
+     ΓÇó Path Traversal / LFI
+     ΓÇó SSRF
+     ΓÇó NoSQL Injection
+     ΓÇó XXE Injection
+     ΓÇó Open Redirect
+     ΓÇó CORS Misconfiguration
+     ΓÇó Prototype Pollution
+
+[1m  Score: 0 confirmed, 3 likely real, 1 inconclusive, 10 false positives[0m
+[2m  Completed at 2026-03-04T18:52:57.083Z[0m
+

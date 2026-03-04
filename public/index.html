@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BugHunter Pro v4.0 — AI-Powered Extreme Web Security Scanner">
+  <title>BugHunter Pro v4.0 — AI Extreme Scanner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="scanlines"></div>
+  <div class="grid-bg"></div>
+
+  <header id="header">
+    <div class="header-inner">
+      <div class="logo">
+        <div class="logo-icon">
+          <svg width="36" height="36" viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="16" stroke="url(#g1)" stroke-width="2.5" fill="none" />
+            <path d="M12 18 L18 12 L24 18 L18 24 Z" stroke="url(#g1)" stroke-width="2" fill="rgba(0,255,200,0.1)" />
+            <circle cx="18" cy="18" r="3" fill="url(#g1)" />
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="36" y2="36">
+                <stop offset="0%" stop-color="#00ffc8" />
+                <stop offset="100%" stop-color="#7b61ff" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <h1>BugHunter <span class="accent">Pro</span> <span class="version-badge">v4.0 AI EXTREME</span></h1>
+          <span class="tagline">AI-Powered Web Security Scanner</span>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button id="btn-export" class="btn btn-ghost" disabled>⬇ Export Report</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Target Input -->
+    <section class="target-section">
+      <div class="target-card glass">
+        <div class="target-label"><span class="dot-accent"></span> TARGET</div>
+        <div class="target-input-row">
+          <input type="url" id="target-url" placeholder="https://target.com?id=1&search=test" autocomplete="off"
+            spellcheck="false">
+          <button id="btn-scan" class="btn btn-primary">
+            <span class="btn-text">⚡ EXTREME SCAN</span>
+            <span class="btn-loader" style="display:none;"><span class="spinner"></span>Scanning...</span>
+          </button>
+        </div>
+        <div class="scan-hint">💡 Add query params (e.g. <code>?id=1&file=test&url=http://x</code>) to enable SQLi, XSS,
+          IDOR, LFI, SSRF, and CMDi modules</div>
+      </div>
+    </section>
+
+    <!-- Attack Surface Stats -->
+    <section id="crawl-stats" class="crawl-stats" style="display:none;">
+      <div class="stats-bar glass">
+        <div class="stat-item"><span class="stat-val" id="stat-requests">0</span><span class="stat-lbl">Requests</span>
+        </div>
+        <div class="stat-item"><span class="stat-val" id="stat-pages">0</span><span class="stat-lbl">Pages</span></div>
+        <div class="stat-item"><span class="stat-val" id="stat-forms">0</span><span class="stat-lbl">Forms</span></div>
+        <div class="stat-item"><span class="stat-val" id="stat-params">0</span><span class="stat-lbl">Params</span>
+        </div>
+        <div class="stat-item"><span class="stat-val" id="stat-endpoints">0</span><span
+            class="stat-lbl">Endpoints</span></div>
+        <div class="stat-item"><span class="stat-val" id="stat-findings">0</span><span class="stat-lbl">Findings</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Progress -->
+    <section id="progress-section" class="progress-section" style="display:none;">
+      <div class="progress-card glass">
+        <div class="progress-header">
+          <div class="pulse-dot"></div><span id="progress-status">Initializing...</span>
+        </div>
+        <div class="progress-bar-track">
+          <div id="progress-bar" class="progress-bar-fill"></div>
+        </div>
+        <div id="module-status-grid" class="module-status-grid"></div>
+      </div>
+    </section>
+
+    <!-- Summary Cards -->
+    <section id="summary-section" class="summary-section" style="display:none;">
+      <div class="summary-grid">
+        <div class="summary-card glass critical">
+          <div class="sum-count" id="sc-critical">0</div>
+          <div class="sum-label">Critical</div>
+        </div>
+        <div class="summary-card glass high">
+          <div class="sum-count" id="sc-high">0</div>
+          <div class="sum-label">High</div>
+        </div>
+        <div class="summary-card glass medium">
+          <div class="sum-count" id="sc-medium">0</div>
+          <div class="sum-label">Medium</div>
+        </div>
+        <div class="summary-card glass low">
+          <div class="sum-count" id="sc-low">0</div>
+          <div class="sum-label">Low</div>
+        </div>
+        <div class="summary-card glass info">
+          <div class="sum-count" id="sc-info">0</div>
+          <div class="sum-label">Info</div>
+        </div>
+        <div class="summary-card glass total">
+          <div class="sum-count" id="sc-total">0</div>
+          <div class="sum-label">Total</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tabs: Results / Request Log -->
+    <section id="output-section" class="output-section" style="display:none;">
+      <div class="output-tabs">
+        <button class="otab active" data-tab="results">🔍 Findings</button>
+        <button class="otab" data-tab="requests">📡 Request Log</button>
+      </div>
+
+      <!-- Findings -->
+      <div id="tab-results" class="tab-content active">
+        <div class="results-toolbar">
+          <div class="results-tabs" id="results-tabs">
+            <button class="tab active" data-filter="all">All</button>
+            <button class="tab" data-filter="critical">Critical</button>
+            <button class="tab" data-filter="high">High</button>
+            <button class="tab" data-filter="medium">Medium</button>
+            <button class="tab" data-filter="low">Low</button>
+            <button class="tab" data-filter="info">Info</button>
+          </div>
+          <input type="text" id="results-search" placeholder="Filter results..." class="search-input" />
+        </div>
+        <div id="results-list" class="results-list"></div>
+      </div>
+
+      <!-- Request Log -->
+      <div id="tab-requests" class="tab-content">
+        <div class="req-log-header">
+          <span id="req-count">0 requests</span>
+          <input type="text" id="req-search" placeholder="Filter requests..." class="search-input" />
+        </div>
+        <div id="request-log" class="request-log"></div>
+      </div>
+    </section>
+
+    <!-- Welcome -->
+    <section id="welcome-section" class="welcome-section">
+      <div class="welcome-content">
+        <div class="welcome-icon">
+          <svg width="80" height="80" viewBox="0 0 80 80" fill="none">
+            <circle cx="40" cy="40" r="35" stroke="url(#g2)" stroke-width="2" stroke-dasharray="6 4" opacity="0.4" />
+            <circle cx="40" cy="40" r="25" stroke="url(#g2)" stroke-width="1.5" opacity="0.6" />
+            <circle cx="40" cy="40" r="15" stroke="url(#g2)" stroke-width="1.5" />
+            <circle cx="40" cy="40" r="5" fill="url(#g2)" />
+            <defs>
+              <linearGradient id="g2" x1="0" y1="0" x2="80" y2="80">
+                <stop offset="0%" stop-color="#00ffc8" />
+                <stop offset="100%" stop-color="#7b61ff" />
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <h2>AI Extreme Mode Ready</h2>
+        <p>42 scanning modules • Deep learning analysis • Attack chain detection • Auto PoC generation</p>
+        <div class="feature-grid">
+          <div class="feature-item">🕷️ Deep Crawler</div>
+          <div class="feature-item">🔒 Headers (9 checks)</div>
+          <div class="feature-item">🛡️ SSL/TLS</div>
+          <div class="feature-item">🌐 CORS Abuse</div>
+          <div class="feature-item">🍪 Cookie Audit</div>
+          <div class="feature-item">🔍 Tech Fingerprint</div>
+          <div class="feature-item">📡 39 Port Scan</div>
+          <div class="feature-item">📂 160+ Paths</div>
+          <div class="feature-item">🔑 Secret Detector</div>
+          <div class="feature-item">💉 SQLi (28 payloads)</div>
+          <div class="feature-item">⚡ XSS (25 payloads)</div>
+          <div class="feature-item">📋 Form Scanner</div>
+          <div class="feature-item">🔄 HTTP Methods</div>
+          <div class="feature-item">🆔 IDOR</div>
+          <div class="feature-item">💀 CRLF/Host Inject</div>
+          <div class="feature-item">📁 Path Traversal</div>
+          <div class="feature-item">⌨️ Cmd Injection</div>
+          <div class="feature-item">🌍 SSRF</div>
+          <div class="feature-item">🧱 WAF Detect</div>
+          <div class="feature-item">⏱️ Rate Limit</div>
+          <div class="feature-item">↪️ Open Redirect</div>
+          <div class="feature-item">🗺️ Subdomains</div>
+          <div class="feature-item">🧪 SSTI (22 payloads)</div>
+          <div class="feature-item">📄 XXE Injection</div>
+          <div class="feature-item">🍃 NoSQL Injection</div>
+          <div class="feature-item">🎟️ JWT Analysis</div>
+          <div class="feature-item">🏴 Subdomain Takeover</div>
+          <div class="feature-item">🧬 Prototype Pollution</div>
+          <div class="feature-item">📊 GraphQL Security</div>
+          <div class="feature-item">🚪 403 Bypass</div>
+          <div class="feature-item">📦 HTTP Smuggling</div>
+          <div class="feature-item">💾 Cache Poisoning</div>
+          <div class="feature-item">🖱️ Clickjacking</div>
+          <div class="feature-item">🔓 Deserialization</div>
+          <div class="feature-item">🛡️ CSRF</div>
+          <div class="feature-item">🌐 DNS Security</div>
+          <div class="feature-item">🔌 WebSocket</div>
+          <div class="feature-item ai-feature">🧠 AI Vuln Correlation</div>
+          <div class="feature-item ai-feature">🧬 Smart Payload Mutator</div>
+          <div class="feature-item ai-feature">⛓️ Attack Chain Detector</div>
+          <div class="feature-item ai-feature">🤖 ML Confidence Scorer</div>
+          <div class="feature-item ai-feature">🎯 Exploit PoC Generator</div>
+          <div class="feature-item ai-feature">🔬 Deep Recon (JS Analysis)</div>
+          <div class="feature-item">📊 JSON Report</div>
+          <div class="feature-item">📡 Live Req Log</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <span class="footer-warning">⚠️ Authorized testing only. Unauthorized scanning is illegal.</span>
+      <span class="footer-version">BugHunter Pro v4.0 AI EXTREME</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
